@@ -25,36 +25,36 @@ Every project is free, open-source, and actively maintained. Categories are tagg
 
 Notes, knowledge bases, kanban, and personal workspace tools.
 
-* [Excalidraw](https://github.com/excalidraw/excalidraw) ⭐ 136,457 | 🐛 3,629 | 🌐 TypeScript | 📅 2026-11-28 — Virtual whiteboard for hand-drawn-style diagrams.
-* [Affine](https://github.com/toeverything/AFFiNE) ⭐ 79,890 | 🐛 658 | 🌐 TypeScript | 📅 2026-11-28 — Local-first Notion and Miro alternative.
-* [Reactive Resume](https://github.com/AmruthPillai/Reactive-Resume) ⭐ 46,177 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-27 — Free and open-source resume builder.
-* [Docmost](https://github.com/docmost/docmost) ⭐ 22,447 | 🐛 301 | 🌐 TypeScript | 📅 2026-11-28 — Open-source Notion and Confluence alternative.
-* [Colanode](https://github.com/colanode/colanode) ⭐ 5,237 | 🐛 48 | 🌐 TypeScript | 📅 2026-04-03 — Local-first Slack and Notion alternative.
-* [Slash](https://github.com/yourselfhosted/slash) ⭐ 3,192 | 🐛 44 | 🌐 TypeScript | 📅 2026-08-24 — Open-source URL shortener and bookmarks manager.
-* [Kanba](https://github.com/Kanba-co/kanba) ⭐ 664 | 🐛 11 | 🌐 TypeScript | 📅 2026-08-08 — Minimal open-source Trello alternative.
+* [Excalidraw](https://github.com/excalidraw/excalidraw) ⭐ 136,524 | 🐛 3,635 | 🌐 TypeScript | 📅 2026-11-29 — Virtual whiteboard for hand-drawn-style diagrams.
+* [Affine](https://github.com/toeverything/AFFiNE) ⭐ 80,342 | 🐛 655 | 🌐 TypeScript | 📅 2026-11-29 — Local-first Notion and Miro alternative.
+* [Reactive Resume](https://github.com/AmruthPillai/Reactive-Resume) ⭐ 46,214 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-27 — Free and open-source resume builder.
+* [Docmost](https://github.com/docmost/docmost) ⭐ 22,457 | 🐛 301 | 🌐 TypeScript | 📅 2026-11-29 — Open-source Notion and Confluence alternative.
+* [Colanode](https://github.com/colanode/colanode) ⭐ 5,242 | 🐛 48 | 🌐 TypeScript | 📅 2026-04-03 — Local-first Slack and Notion alternative.
+* [Slash](https://github.com/yourselfhosted/slash) ⭐ 3,194 | 🐛 44 | 🌐 TypeScript | 📅 2026-08-24 — Open-source URL shortener and bookmarks manager.
+* [Kanba](https://github.com/Kanba-co/kanba) ⭐ 665 | 🐛 11 | 🌐 TypeScript | 📅 2026-08-08 — Minimal open-source Trello alternative.
 
 ## Communication & Email
 
 Customer support, email infrastructure, newsletters, and notifications.
 
-* [Chatwoot](https://github.com/chatwoot/chatwoot) ⭐ 40,734 | 🐛 1,657 | 🌐 Ruby | 📅 2026-11-28 — Open-source customer support and Intercom alternative.
-* [Novu](https://github.com/novuhq/novu) ⭐ 40,434 | 🐛 114 | 🌐 TypeScript | 📅 2026-11-28 — Open-source multi-channel notifications infrastructure.
-* [Listmonk](https://github.com/knadh/listmonk) ⭐ 24,500 | 🐛 59 | 🌐 Go | 📅 2026-11-28 — High-performance self-hosted newsletter and mailing list manager.
-* [useSend](https://github.com/usesend/useSend) ⭐ 4,832 | 🐛 49 | 🌐 TypeScript | 📅 2026-11-28 — Open-source Resend and SendGrid alternative.
-* [Open Archiver](https://github.com/LogicLabs-OU/OpenArchiver) ⭐ 2,496 | 🐛 249 | 🌐 TypeScript | 📅 2026-11-27 — Self-hosted email archiving and search.
-* [Notifuse](https://github.com/Notifuse/notifuse) ⭐ 2,311 | 🐛 4 | 🌐 Go | 📅 2026-11-27 — Self-hosted Mailchimp and Brevo alternative.
+* [Chatwoot](https://github.com/chatwoot/chatwoot) ⭐ 40,793 | 🐛 1,660 | 🌐 Ruby | 📅 2026-11-28 — Open-source customer support and Intercom alternative.
+* [Novu](https://github.com/novuhq/novu) ⭐ 40,439 | 🐛 98 | 🌐 TypeScript | 📅 2026-11-29 — Open-source multi-channel notifications infrastructure.
+* [Listmonk](https://github.com/knadh/listmonk) ⭐ 24,516 | 🐛 61 | 🌐 Go | 📅 2026-11-29 — High-performance self-hosted newsletter and mailing list manager.
+* [useSend](https://github.com/usesend/useSend) ⭐ 4,835 | 🐛 49 | 🌐 TypeScript | 📅 2026-11-28 — Open-source Resend and SendGrid alternative.
+* [Open Archiver](https://github.com/LogicLabs-OU/OpenArchiver) ⭐ 2,496 | 🐛 251 | 🌐 TypeScript | 📅 2026-11-27 — Self-hosted email archiving and search.
+* [Notifuse](https://github.com/Notifuse/notifuse) ⭐ 2,313 | 🐛 4 | 🌐 Go | 📅 2026-11-27 — Self-hosted Mailchimp and Brevo alternative.
 * [Gmail Cleaner](https://github.com/Gururagavendra/gmail-cleaner) ⭐ 2,160 | 🐛 31 | 🌐 Python | 📅 2026-10-22 — Bulk unsubscribe and clean Gmail locally.
-* [Sessy](https://github.com/marckohlbrugge/sessy) ⭐ 946 | 🐛 8 | 🌐 Ruby | 📅 2026-11-24 — Open-source email observability for AWS SES.
+* [Sessy](https://github.com/marckohlbrugge/sessy) ⭐ 945 | 🐛 8 | 🌐 Ruby | 📅 2026-11-24 — Open-source email observability for AWS SES.
 
 ## Storage & File Sharing
 
 Self-hosted cloud storage and peer-to-peer file transfer.
 
-* [LocalSend](https://github.com/localsend/localsend) ⭐ 101,318 | 🐛 1,052 | 🌐 Dart | 📅 2026-11-24 — AirDrop-style file sharing across all platforms.
-* [Cloudreve](https://github.com/cloudreve/Cloudreve) ⭐ 29,019 | 🐛 154 | 🌐 Go | 📅 2026-11-27 — Self-hosted cloud storage with multi-cloud support.
-* [ownCloud](https://github.com/owncloud/core) ⭐ 8,851 | 🐛 147 | 🌐 PHP | 📅 2026-11-25 — Self-hosted file sync and content collaboration.
-* [OxiCloud](https://github.com/DioCrafts/OxiCloud) ⭐ 3,753 | 🐛 119 | 🌐 Rust | 📅 2026-11-28 — Ultra-fast self-hosted cloud built in Rust.
-* [Zipline](https://github.com/diced/zipline) ⭐ 3,531 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-20 — Powerful self-hosted file and image uploader.
+* [LocalSend](https://github.com/localsend/localsend) ⭐ 101,477 | 🐛 1,057 | 🌐 Dart | 📅 2026-11-24 — AirDrop-style file sharing across all platforms.
+* [Cloudreve](https://github.com/cloudreve/Cloudreve) ⭐ 29,025 | 🐛 154 | 🌐 Go | 📅 2026-11-27 — Self-hosted cloud storage with multi-cloud support.
+* [ownCloud](https://github.com/owncloud/core) ⭐ 8,853 | 🐛 150 | 🌐 PHP | 📅 2026-11-29 — Self-hosted file sync and content collaboration.
+* [OxiCloud](https://github.com/DioCrafts/OxiCloud) ⭐ 3,759 | 🐛 120 | 🌐 Rust | 📅 2026-11-29 — Ultra-fast self-hosted cloud built in Rust.
+* [Zipline](https://github.com/diced/zipline) ⭐ 3,532 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-20 — Powerful self-hosted file and image uploader.
 * [Transfer.zip](https://github.com/robinkarlberg/transfer.zip-web) ⭐ 1,511 | 🐛 9 | 🌐 JavaScript | 📅 2026-10-23 — Self-hosted WeTransfer alternative for file sharing.
 * [FileRise](https://github.com/error311/FileRise) ⭐ 1,030 | 🐛 9 | 🌐 JavaScript | 📅 2026-11-25 — Self-hosted file manager with WebDAV.
 
@@ -62,9 +62,9 @@ Self-hosted cloud storage and peer-to-peer file transfer.
 
 Video editing, photo galleries, image optimization, and screen recording.
 
-* [Cap (screen recording)](https://github.com/CapSoftware/Cap) ⭐ 25,737 | 🐛 488 | 🌐 Rust | 📅 2026-11-28 — Open-source Loom alternative for screen recordings.
-* [Mazanoke](https://github.com/civilblur/mazanoke) ⭐ 2,747 | 🐛 18 | 🌐 CSS | 📅 2026-09-20 — In-browser image optimizer that works offline.
-* [Kimu](https://github.com/trykimu/videoeditor) ⭐ 2,315 | 🐛 45 | 🌐 TypeScript | 📅 2026-09-10 — AI-powered browser-based video editor.
+* [Cap (screen recording)](https://github.com/CapSoftware/Cap) ⭐ 25,779 | 🐛 486 | 🌐 Rust | 📅 2026-11-29 — Open-source Loom alternative for screen recordings.
+* [Mazanoke](https://github.com/civilblur/mazanoke) ⭐ 2,748 | 🐛 18 | 🌐 CSS | 📅 2026-09-20 — In-browser image optimizer that works offline.
+* [Kimu](https://github.com/trykimu/videoeditor) ⭐ 2,317 | 🐛 45 | 🌐 TypeScript | 📅 2026-09-10 — AI-powered browser-based video editor.
 * [Photofield](https://github.com/SmilyOrg/photofield) ⭐ 621 | 🐛 37 | 🌐 Go | 📅 2026-11-19 — Blazing-fast self-hosted photo gallery viewer.
 * [Kriti Images](https://github.com/kritihq/kriti-images) ⭐ 270 | 🐛 2 | 🌐 Go | 📅 2026-03-14 — Open-source Cloudflare Images alternative.
 
@@ -72,56 +72,56 @@ Video editing, photo galleries, image optimization, and screen recording.
 
 PDF management and document signing.
 
-* [DocuSeal](https://github.com/docusealco/docuseal) ⭐ 19,188 | 🐛 131 | 🌐 Ruby | 📅 2026-11-23 — Open-source DocuSign alternative for signing.
-* [Documenso](https://github.com/documenso/documenso) ⭐ 15,946 | 🐛 263 | 🌐 TypeScript | 📅 2026-11-27 — Open-source DocuSign alternative for documents.
+* [DocuSeal](https://github.com/docusealco/docuseal) ⭐ 19,199 | 🐛 132 | 🌐 Ruby | 📅 2026-11-23 — Open-source DocuSign alternative for signing.
+* [Documenso](https://github.com/documenso/documenso) ⭐ 15,954 | 🐛 265 | 🌐 TypeScript | 📅 2026-11-27 — Open-source DocuSign alternative for documents.
 * [PDFDing](https://github.com/mrmn2/PdfDing) ⚠️ Archived — Self-hosted PDF manager, viewer, and editor.
 
 ## Analytics
 
 Privacy-friendly web analytics and telemetry.
 
-* [Umami](https://github.com/umami-software/umami) ⭐ 40,460 | 🐛 147 | 🌐 TypeScript | 📅 2026-11-28 — Simple, privacy-focused web analytics.
-* [Rybbit](https://github.com/rybbit-io/rybbit) ⭐ 13,370 | 🐛 215 | 🌐 TypeScript | 📅 2026-11-28 — Privacy-friendly Google Analytics alternative.
-* [Ackee](https://github.com/electerious/Ackee) ⭐ 4,735 | 🐛 22 | 🌐 JavaScript | 📅 2026-10-23 — Self-hosted, node-based privacy analytics.
+* [Umami](https://github.com/umami-software/umami) ⭐ 40,483 | 🐛 149 | 🌐 TypeScript | 📅 2026-11-29 — Simple, privacy-focused web analytics.
+* [Rybbit](https://github.com/rybbit-io/rybbit) ⭐ 13,369 | 🐛 215 | 🌐 TypeScript | 📅 2026-11-28 — Privacy-friendly Google Analytics alternative.
+* [Ackee](https://github.com/electerious/Ackee) ⭐ 4,736 | 🐛 22 | 🌐 JavaScript | 📅 2026-10-23 — Self-hosted, node-based privacy analytics.
 * [Self-hosted Metrics](https://self-hosted-metrics.com) — Privacy-first telemetry for self-hosted apps.
 
 ## Content & Feeds
 
 CMS, RSS readers, and social publishing.
 
-* [RSSHub](https://github.com/DIYgod/RSSHub) ⭐ 47,435 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-28 — Generate RSS feeds for almost anything.
-* [Postiz](https://github.com/gitroomhq/postiz-app) ⭐ 42,599 | 🐛 206 | 🌐 TypeScript | 📅 2026-11-27 — Open-source social media scheduling tool.
-* [Miniflux](https://github.com/miniflux/v2) ⭐ 9,986 | 🐛 292 | 🌐 Go | 📅 2026-11-28 — Minimalist, opinionated self-hosted RSS reader.
-* [Statamic](https://github.com/statamic/cms) ⭐ 4,924 | 🐛 205 | 🌐 PHP | 📅 2026-11-27 — Flat-first, Laravel-powered modern CMS.
+* [RSSHub](https://github.com/DIYgod/RSSHub) ⭐ 47,450 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-29 — Generate RSS feeds for almost anything.
+* [Postiz](https://github.com/gitroomhq/postiz-app) ⭐ 42,674 | 🐛 204 | 🌐 TypeScript | 📅 2026-11-29 — Open-source social media scheduling tool.
+* [Miniflux](https://github.com/miniflux/v2) ⭐ 9,990 | 🐛 293 | 🌐 Go | 📅 2026-11-29 — Minimalist, opinionated self-hosted RSS reader.
+* [Statamic](https://github.com/statamic/cms) ⭐ 4,924 | 🐛 206 | 🌐 PHP | 📅 2026-11-27 — Flat-first, Laravel-powered modern CMS.
 * [Cockpit](https://github.com/Cockpit-HQ/Cockpit) ⭐ 766 | 🐛 72 | 🌐 PHP | 📅 2026-11-14 — Headless, API-first content management system.
 
 ## Business & Commerce
 
 E-commerce, invoicing, and billing.
 
-* [Medusa](https://github.com/medusajs/medusa) ⭐ 37,482 | 🐛 126 | 🌐 TypeScript | 📅 2026-11-28 — Open-source Shopify alternative for ecommerce.
-* [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) ⭐ 10,623 | 🐛 237 | 🌐 PHP | 📅 2026-11-27 — Invoicing, billing, and payments platform.
-* [Paymenter](https://github.com/Paymenter/Paymenter) ⭐ 2,872 | 🐛 114 | 🌐 PHP | 📅 2026-11-28 — Open-source billing platform for hosting companies.
+* [Medusa](https://github.com/medusajs/medusa) ⭐ 37,507 | 🐛 126 | 🌐 TypeScript | 📅 2026-11-28 — Open-source Shopify alternative for ecommerce.
+* [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) ⭐ 10,630 | 🐛 241 | 🌐 PHP | 📅 2026-11-29 — Invoicing, billing, and payments platform.
+* [Paymenter](https://github.com/Paymenter/Paymenter) ⭐ 2,876 | 🐛 114 | 🌐 PHP | 📅 2026-11-28 — Open-source billing platform for hosting companies.
 * [Invoicely](https://github.com/legions-developer/invoicely) ⭐ 924 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-05 — Simple modern invoice generator.
 
 ## Security & Privacy
 
 Authentication, password management, secrets, CAPTCHA, and ad blocking.
 
-* [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) ⭐ 38,915 | 🐛 1,296 | 🌐 TypeScript | 📅 2026-11-27 — Network-wide ad and tracker blocker.
-* [Infisical](https://github.com/Infisical/infisical) ⭐ 30,870 | 🐛 888 | 🌐 TypeScript | 📅 2026-11-28 — Open-source secrets management platform.
-* [authentik](https://github.com/goauthentik/authentik) ⭐ 26,508 | 🐛 953 | 🌐 Python | 📅 2026-11-28 — Open-source identity provider and SSO.
-* [Cap (CAPTCHA)](https://github.com/tiagozip/cap) ⭐ 8,578 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-28 — Self-hosted CAPTCHA for the modern web.
-* [Passbolt](https://github.com/passbolt/passbolt_api) ⭐ 6,254 | 🐛 27 | 🌐 PHP | 📅 2026-11-12 — Open-source password manager for teams.
+* [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) ⭐ 38,946 | 🐛 1,299 | 🌐 TypeScript | 📅 2026-11-27 — Network-wide ad and tracker blocker.
+* [Infisical](https://github.com/Infisical/infisical) ⭐ 30,896 | 🐛 893 | 🌐 TypeScript | 📅 2026-11-29 — Open-source secrets management platform.
+* [authentik](https://github.com/goauthentik/authentik) ⭐ 26,513 | 🐛 953 | 🌐 Python | 📅 2026-11-29 — Open-source identity provider and SSO.
+* [Cap (CAPTCHA)](https://github.com/tiagozip/cap) ⭐ 8,589 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-29 — Self-hosted CAPTCHA for the modern web.
+* [Passbolt](https://github.com/passbolt/passbolt_api) ⭐ 6,253 | 🐛 27 | 🌐 PHP | 📅 2026-11-12 — Open-source password manager for teams.
 
 ## Developer Tools
 
 Runtimes, search, internal tools, package registries, and AI coding.
 
-* [Deno](https://github.com/denoland/deno) ⭐ 108,958 | 🐛 1,767 | 🌐 Rust | 📅 2026-11-28 — Secure JavaScript and TypeScript runtime.
-* [T3 Chat Code](https://github.com/pingdotgg/t3code) ⭐ 82,932 | 🐛 3,879 | 🌐 TypeScript | 📅 2026-11-28 — Minimal web GUI for AI coding agents.
-* [Typesense](https://github.com/typesense/typesense) ⭐ 27,186 | 🐛 946 | 🌐 C++ | 📅 2026-11-27 — Fast, typo-tolerant open-source search engine.
-* [Windmill](https://github.com/windmill-labs/windmill) ⭐ 18,755 | 🐛 863 | 🌐 Rust | 📅 2026-11-28 — Open-source developer platform for internal tools.
+* [Deno](https://github.com/denoland/deno) ⭐ 109,044 | 🐛 1,770 | 🌐 Rust | 📅 2026-11-29 — Secure JavaScript and TypeScript runtime.
+* [T3 Chat Code](https://github.com/pingdotgg/t3code) ⭐ 83,883 | 🐛 4,019 | 🌐 TypeScript | 📅 2026-11-29 — Minimal web GUI for AI coding agents.
+* [Typesense](https://github.com/typesense/typesense) ⭐ 27,190 | 🐛 947 | 🌐 C++ | 📅 2026-11-27 — Fast, typo-tolerant open-source search engine.
+* [Windmill](https://github.com/windmill-labs/windmill) ⭐ 18,771 | 🐛 864 | 🌐 Rust | 📅 2026-11-29 — Open-source developer platform for internal tools.
 * [Crikket](https://github.com/redpangilinan/crikket) ⭐ 163 | 🐛 25 | 🌐 TypeScript | 📅 2026-03-19 — Instant bug reporting and feedback tool.
 * [RepoFlow](https://github.com/RepoFlow-Package-Management) — Universal package registry and proxy manager.
 
@@ -129,17 +129,17 @@ Runtimes, search, internal tools, package registries, and AI coding.
 
 Server platforms and homelab dashboards.
 
-* [Puter](https://github.com/HeyPuter/puter) ⭐ 44,288 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-28 — Web-based, self-hostable internet OS.
-* [Glance](https://github.com/glanceapp/glance) ⭐ 38,409 | 🐛 326 | 🌐 Go | 📅 2026-11-07 — Customizable, fast self-hosted dashboard.
-* [Cosmos Cloud](https://github.com/azukaar/Cosmos-Server) ⭐ 6,202 | 🐛 214 | 🌐 Go | 📅 2026-11-12 — Secure all-in-one self-hosted server platform.
+* [Puter](https://github.com/HeyPuter/puter) ⭐ 44,294 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-29 — Web-based, self-hostable internet OS.
+* [Glance](https://github.com/glanceapp/glance) ⭐ 38,420 | 🐛 325 | 🌐 Go | 📅 2026-11-29 — Customizable, fast self-hosted dashboard.
+* [Cosmos Cloud](https://github.com/azukaar/Cosmos-Server) ⭐ 6,205 | 🐛 214 | 🌐 Go | 📅 2026-11-29 — Secure all-in-one self-hosted server platform.
 * [Dashwise](https://github.com/andreasmolnardev/dashwise) ⭐ 469 | 🐛 40 | 🌐 TypeScript | 📅 2026-11-04 — All-in-one homelab dashboard with auth.
 
 ## Utilities
 
 File converters and small tools.
 
-* [ConvertX](https://github.com/C4illin/ConvertX) ⭐ 19,808 | 🐛 130 | 🌐 TypeScript | 📅 2026-11-23 — Self-hosted online file converter for 1000+ formats.
-* [VERT](https://github.com/VERT-sh/VERT) ⭐ 16,366 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27 — Local file converter powered by WebAssembly.
+* [ConvertX](https://github.com/C4illin/ConvertX) ⭐ 19,810 | 🐛 130 | 🌐 TypeScript | 📅 2026-11-23 — Self-hosted online file converter for 1000+ formats.
+* [VERT](https://github.com/VERT-sh/VERT) ⭐ 16,373 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27 — Local file converter powered by WebAssembly.
 
 ***
 
@@ -149,4 +149,4 @@ Suggestions welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the criteria and
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
